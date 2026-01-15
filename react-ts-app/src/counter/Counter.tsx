@@ -48,7 +48,7 @@ const Counter: React.FC = () => {
 
         <p className='counter-messege'> 
           {count === 0 && 'начинаем'}
-          {count > 0 && `ОРБИТАЛЬНЫЙ УРОВЕНЬ: ${count}`} 
+          {count > 0 && `cчет: ${count}`} 
           {count < 0 && 'отрицательное'}
         </p>
       </div>
